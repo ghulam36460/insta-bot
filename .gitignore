@@ -1,0 +1,55 @@
+# Bot System Security Files
+.bot_key
+bot_accounts_*.json
+final_summary_*.json
+research_accounts_*.json
+test_accounts.json
+
+# Log Files
+*.log
+bot_analytics_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Test files
+test_accounts.json

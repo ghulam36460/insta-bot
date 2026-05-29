@@ -1,0 +1,30 @@
+# AI Vision Agent Requirements
+# ==============================
+# Install with: pip install -r requirements_ai_vision.txt
+
+# Core Computer Vision
+easyocr>=1.7.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+
+# PyTorch (for EasyOCR and local models)
+# Install CUDA version for GPU support: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Optional: Tesseract OCR (requires system installation)
+# Windows: Download from https://github.com/UB-Mannheim/tesseract/wiki
+# Linux: sudo apt install tesseract-ocr
+# Mac: brew install tesseract
+pytesseract>=0.3.10
+
+# Optional: Vision API Support (for enhanced analysis)
+openai>=1.0.0           # For GPT-4 Vision API
+google-generativeai>=0.3.0  # For Google Gemini Vision API
+
+# Existing bot requirements (if not already installed)
+selenium>=4.0.0
+undetected-chromedriver>=3.5.0
+requests>=2.28.0
+faker>=18.0.0
